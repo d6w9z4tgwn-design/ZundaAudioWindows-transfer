@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zundaaudiowindows"
+version = "0.1.0"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "mlx[cuda12]==0.32.5",
+  "mlx-audio-separator==0.1.20",
+  "numpy>=2",
+  "scipy",
+  "sounddevice",
+  "soundfile",
+  "soxr",
+  "librosa",
+  "faiss-cpu",
+  "psutil",
+  "einops",
+  "asteroid==0.7.0",
+  "transformers==4.55.4",
+  "hsvc @ git+https://github.com/IAHispano/HSVC.git@bd9e699fe02dcf34d7e0bf0011df5fae8c1d0a37",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

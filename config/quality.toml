@@ -1,0 +1,27 @@
+[audio]
+sample_rate = 48000
+window_seconds = 12.0
+overlap_seconds = 2.0
+input = ""
+# 空欄の場合は macOS のデフォルト出力。BlackHole は出力に選べません。
+output = ""
+headroom_seconds = 0.6
+
+[models]
+directory = "../models"
+rvc_checkout = "../vendor/rvc-mlx"
+separator = "model_bs_roformer_ep_317_sdr_12.9755.safetensors"
+separator_config = "model_bs_roformer_ep_317_sdr_12.9755.yaml"
+overlap = 4.5
+batch_size = 1
+index_rate = 0.5
+pitch = 0
+vocal_gain_db = 0.0
+instrumental_gain_db = 0.0
+voice_floor_db = -48.0
+karaoke = "mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.safetensors"
+karaoke_config = "mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956_config.yaml"
+dereverb = "dereverb-echo_mel_band_roformer_sdr_13.4843_v2.safetensors"
+dereverb_config = "config_dereverb-echo_mel_band_roformer_sdr_13.4843_v2.yaml"
+# ensemble = "mel_band_roformer_instrumental_instv7n_gabox.safetensors"
+# ensemble_config = "config_mel_band_roformer_instrumental_gabox.yaml"
